@@ -16,4 +16,16 @@ A read-only Windows system monitoring tool built with PowerShell.
 Open PowerShell and run:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\system_monitor.ps1
+powershell -ExecutionPolicy Bypass -File .\system_monitor.ps
+```
+
+
+https://github.com/user-attachments/assets/8278d5cb-1c30-4e9a-8534-5ce8e2fda18e
+
+
+
+
+
+
+
+
